@@ -7,3 +7,4 @@ htmlcov/
 *.db
 database.db
 .ruff_cache
+.env
