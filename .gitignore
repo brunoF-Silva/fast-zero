@@ -6,3 +6,4 @@ htmlcov/
 *_db.sqlite3
 *.db
 database.db
+.ruff_cache

@@ -11,7 +11,8 @@ dependencies = [
     "fastapi[standard] (>=0.165.0,<0.166.0)",
     "pytest (>=9.2.0,<10.0.0)",
     "sqlalchemy (>=2.1.9,<3.0.0)",
-    "uvicorn (>=0.55.0,<0.56.0)"
+    "uvicorn (>=0.55.0,<0.56.0)",
+    "pydantic (>=2.14.4,<3.0.0)"
 ]
 
 [build-system]
